@@ -1,0 +1,115 @@
+.page {
+  min-height: 100dvh;
+  padding-bottom: 80px;
+}
+
+.header {
+  background: linear-gradient(135deg, var(--parchment) 0%, var(--warm-tan) 100%);
+  padding: 3rem 0 1.5rem;
+  border-bottom: 1px solid rgba(192, 123, 90, 0.15);
+}
+
+.greeting {
+  font-size: 0.8rem;
+  color: var(--terracotta);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--umber);
+  font-style: italic;
+}
+
+.count {
+  font-size: 0.8rem;
+  color: var(--mist);
+  margin-top: 0.3rem;
+}
+
+.main {
+  padding-top: 1.5rem;
+}
+
+.group {
+  margin-bottom: 1.5rem;
+  animation: fadeUp 0.4s ease both;
+}
+
+.dateHeader {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--mist);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.75rem;
+  font-family: var(--font-body);
+  padding-left: 0.25rem;
+}
+
+.dateHeader::first-letter { text-transform: uppercase; }
+
+.empty {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--mist);
+  line-height: 1.8;
+}
+
+.emptyIcon {
+  display: block;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  padding: 4rem;
+}
+
+.spinner {
+  width: 32px;
+  height: 32px;
+  border: 2.5px solid var(--warm-tan);
+  border-top-color: var(--clay);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* FAB */
+.fab {
+  position: fixed;
+  bottom: calc(76px + env(safe-area-inset-bottom));
+  right: 1.25rem;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--clay);
+  color: white;
+  font-size: 2rem;
+  line-height: 1;
+  box-shadow: 0 4px 24px rgba(139, 111, 94, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  transition: var(--transition);
+}
+
+.fab:hover, .fab:active {
+  background: var(--umber);
+  transform: scale(1.08);
+  box-shadow: 0 6px 32px rgba(139, 111, 94, 0.5);
+}
+
+.fab span {
+  margin-top: -2px;
+  font-weight: 300;
+}

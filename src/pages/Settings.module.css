@@ -1,0 +1,212 @@
+.page { min-height: 100dvh; padding-bottom: 80px; }
+
+.header {
+  background: linear-gradient(135deg, var(--parchment) 0%, var(--warm-tan) 100%);
+  padding: 3rem 0 1.5rem;
+  border-bottom: 1px solid rgba(192, 123, 90, 0.15);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--umber);
+  font-style: italic;
+}
+
+.main { padding: 1.5rem 0 2rem; }
+
+.section { margin-bottom: 2rem; }
+
+.sectionTitle {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--mist);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.75rem;
+}
+
+.block {
+  background: white;
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  border: 1px solid rgba(232, 217, 200, 0.5);
+  box-shadow: var(--shadow-soft);
+}
+
+.blockHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.blockTitle {
+  font-weight: 500;
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+.blockDesc {
+  font-size: 0.78rem;
+  color: var(--mist);
+  margin-top: 0.15rem;
+}
+
+.addBtn {
+  background: var(--parchment);
+  color: var(--clay);
+  padding: 0.35rem 0.75rem;
+  border-radius: 99px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.addBtn:hover { background: var(--warm-tan); }
+
+.emptyText { font-size: 0.82rem; color: var(--mist); font-style: italic; margin-top: 0.5rem; }
+
+.reminderRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.timeInput {
+  width: auto;
+  flex-shrink: 0;
+  font-size: 0.9rem;
+  padding: 0.45rem 0.6rem;
+}
+
+.labelInput { flex: 1; font-size: 0.85rem; padding: 0.45rem 0.75rem; }
+
+.removeBtn {
+  background: none;
+  color: var(--mist);
+  font-size: 0.85rem;
+  padding: 0.25rem;
+  flex-shrink: 0;
+}
+
+.removeBtn:hover { color: #C05A3E; }
+
+/* Toggle */
+.toggle {
+  padding: 0.3rem 0.75rem;
+  border-radius: 99px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--parchment);
+  color: var(--mist);
+  flex-shrink: 0;
+  letter-spacing: 0.05em;
+  border: 1.5px solid var(--warm-tan);
+}
+
+.toggleOn {
+  background: var(--clay);
+  color: white;
+  border-color: var(--clay);
+}
+
+/* Random config */
+.randomConfig {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--parchment);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.configRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.configLabel {
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.counter button {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--parchment);
+  color: var(--clay);
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+}
+
+.counter span { font-weight: 600; font-size: 1rem; min-width: 1.5rem; text-align: center; }
+
+.selectSmall {
+  width: auto;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.875rem;
+}
+
+.configNote {
+  font-size: 0.75rem;
+  color: var(--mist);
+  line-height: 1.5;
+  background: var(--parchment);
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius-sm);
+}
+
+.warning {
+  background: #FFF8E1;
+  color: #7A5C00;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Save button */
+.saveBtn {
+  width: 100%;
+  padding: 0.875rem;
+  background: var(--clay);
+  color: white;
+  border-radius: var(--radius-full);
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-top: 0.25rem;
+}
+
+.saveBtn:hover { background: var(--umber); }
+.saveBtn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+.savedBtn { background: var(--forest) !important; }
+
+/* Account */
+.emailText { font-size: 0.875rem; color: var(--ink-soft); margin-bottom: 0.75rem; }
+
+.signOutBtn {
+  background: var(--parchment);
+  color: var(--clay);
+  padding: 0.5rem 1.25rem;
+  border-radius: 99px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.signOutBtn:hover { background: var(--warm-tan); }

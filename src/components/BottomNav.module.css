@@ -1,0 +1,37 @@
+.nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: calc(64px + env(safe-area-inset-bottom));
+  background: white;
+  border-top: 1px solid var(--warm-tan);
+  display: flex;
+  padding-bottom: env(safe-area-inset-bottom);
+  box-shadow: 0 -4px 20px rgba(44, 35, 24, 0.06);
+  z-index: 150;
+}
+
+.tab {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  background: none;
+  color: var(--mist);
+  transition: var(--transition);
+  padding: 0.5rem;
+}
+
+.tab.active { color: var(--clay); }
+
+.icon { font-size: 1.3rem; line-height: 1; }
+
+.label {
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}

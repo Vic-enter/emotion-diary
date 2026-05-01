@@ -1,0 +1,141 @@
+.card {
+  background: white;
+  border-radius: var(--radius-md);
+  margin-bottom: 0.6rem;
+  border: 1px solid rgba(232, 217, 200, 0.5);
+  border-left: 3.5px solid var(--clay);
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.card:hover { box-shadow: var(--shadow-card); }
+
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.emojiWrap {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.emoji { font-size: 1.3rem; }
+
+.info { flex: 1; min-width: 0; }
+
+.emotionRow {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.emotionName {
+  font-weight: 500;
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+.randomBadge { font-size: 0.75rem; }
+
+.intensity {
+  font-size: 0.72rem;
+  color: var(--mist);
+  background: var(--parchment);
+  padding: 0.1rem 0.4rem;
+  border-radius: 99px;
+}
+
+.time {
+  font-size: 0.75rem;
+  color: var(--mist);
+}
+
+.chevron {
+  font-size: 0.65rem;
+  color: var(--mist);
+  flex-shrink: 0;
+}
+
+/* Expanded */
+.details {
+  padding: 0 1rem 1rem;
+  border-top: 1px solid var(--parchment);
+  margin-top: 0;
+  animation: fadeUp 0.2s ease;
+}
+
+.field {
+  display: flex;
+  gap: 0.6rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--parchment);
+}
+
+.field:last-child { border-bottom: none; }
+
+.fieldIcon { font-size: 0.9rem; margin-top: 2px; flex-shrink: 0; }
+
+.fieldLabel {
+  font-size: 0.7rem;
+  color: var(--mist);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+  margin-bottom: 0.2rem;
+}
+
+.fieldValue {
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+.noDetails { font-size: 0.85rem; color: var(--mist); padding: 0.75rem 0; font-style: italic; }
+
+/* Actions */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.deleteBtn {
+  font-size: 0.78rem;
+  color: var(--mist);
+  background: none;
+  padding: 0.25rem 0.5rem;
+}
+
+.deleteBtn:hover { color: #C05A3E; }
+
+.confirmText { font-size: 0.78rem; color: var(--ink-soft); flex: 1; }
+
+.deleteConfirm {
+  font-size: 0.78rem;
+  background: #FEE8E8;
+  color: #9B2B2B;
+  padding: 0.3rem 0.75rem;
+  border-radius: 99px;
+}
+
+.cancelBtn {
+  font-size: 0.78rem;
+  background: var(--parchment);
+  color: var(--clay);
+  padding: 0.3rem 0.75rem;
+  border-radius: 99px;
+}

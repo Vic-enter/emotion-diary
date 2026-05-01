@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap');
+
+:root {
+  /* Paleta cálida y orgánica */
+  --cream: #FAF6F0;
+  --parchment: #F2EBE0;
+  --warm-tan: #E8D9C8;
+  --terracotta: #C07B5A;
+  --clay: #8B6F5E;
+  --umber: #5C3D2E;
+  --forest: #4A5E4F;
+  --sage: #7A9B84;
+  --mist: #A8B8B0;
+  --ink: #2C2318;
+  --ink-soft: #4A3F35;
+
+  /* Emociones - colores */
+  --emotion-alegria: #E8A838;
+  --emotion-tristeza: #6B8FA8;
+  --emotion-ira: #C05A3E;
+  --emotion-miedo: #7B6B9E;
+  --emotion-asco: #6B8A5A;
+  --emotion-sorpresa: #C89A5A;
+  --emotion-calma: #6B9E8A;
+  --emotion-ansiedad: #A87B6B;
+  --emotion-amor: #C07878;
+  --emotion-culpa: #8A7B6B;
+  --emotion-verguenza: #9E7B8A;
+  --emotion-orgullo: #8A9E6B;
+
+  --font-display: 'Lora', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 999px;
+
+  --shadow-soft: 0 2px 20px rgba(44, 35, 24, 0.08);
+  --shadow-card: 0 4px 32px rgba(44, 35, 24, 0.12);
+  --shadow-elevated: 0 8px 48px rgba(44, 35, 24, 0.16);
+
+  --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--cream);
+  color: var(--ink);
+  line-height: 1.6;
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+/* Textura sutil en el fondo */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23noise)' opacity='0.025'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  min-height: 100dvh;
+}
+
+/* Typography */
+h1, h2, h3 {
+  font-family: var(--font-display);
+  line-height: 1.2;
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--parchment); }
+::-webkit-scrollbar-thumb { background: var(--warm-tan); border-radius: 99px; }
+
+/* Inputs globales */
+input, textarea, select {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--ink);
+  background: white;
+  border: 1.5px solid var(--warm-tan);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  width: 100%;
+  transition: var(--transition);
+  outline: none;
+  resize: vertical;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--clay);
+  box-shadow: 0 0 0 3px rgba(139, 111, 94, 0.12);
+}
+
+input::placeholder, textarea::placeholder {
+  color: var(--mist);
+}
+
+/* Botones base */
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  transition: var(--transition);
+}
+
+button:active { transform: scale(0.97); }
+
+/* Layout contenedor */
+.container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(232, 217, 200, 0.5);
+}
+
+/* Animaciones de entrada */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.fade-up { animation: fadeUp 0.4s ease both; }
+.fade-in { animation: fadeIn 0.3s ease both; }
